@@ -5,8 +5,8 @@
 <h2>목차</h2>
 <blockquote>
 <ul>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B0%9C%EC%9A%94">인프라 개요</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8">아키텍처 다이어그램</a></li>
+<li><a href="">인프라 개요</a></li>
+<li><a href="">아키텍처 다이어그램</a></li>
 <li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#iac-%EA%B5%AC%EC%84%B1">IaC 구성</a></li>
 <li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95">환경 설정</a></li>
 <li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">배포 파이프라인</a></li>
