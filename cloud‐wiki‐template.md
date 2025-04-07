@@ -28,20 +28,6 @@ GCP | asia-northeast3 | - | 백업 저장소
 [[인프라 레포지토리](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_IaC_%EB%A0%88%ED%8F%AC_URL_%EC%82%BD%EC%9E%85)](여기에_IaC_레포_URL_삽입)
 <br />
 
-## 목차
-> - [[[인프라 개요](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B0%9C%EC%9A%94)](여기에_위키_URL_삽입#인프라-개요)](#인프라-개요)
-> - [[[아키텍처 다이어그램](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)](여기에_위키_URL_삽입#아키텍처-다이어그램)](#아키텍처-다이어그램)
-> - [[[IaC 구성](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#iac-%EA%B5%AC%EC%84%B1)](여기에_위키_URL_삽입#iac-구성)](#iac-구성)
-> - [[[환경 설정](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](여기에_위키_URL_삽입#환경-설정)](#환경-설정)
-> - [[[배포 파이프라인](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)](여기에_위키_URL_삽입#배포-파이프라인)](#배포-파이프라인)
-> - [[[모니터링 및 알림](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EC%95%8C%EB%A6%BC)](여기에_위키_URL_삽입#모니터링-및-알림)](#모니터링-및-알림)
-> - [[[DR(재해 복구) 계획](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#dr-%EC%9E%AC%ED%95%B4-%EB%B3%B5%EA%B5%AC-%EA%B3%84%ED%9A%8D)](여기에_위키_URL_삽입#dr-재해-복구-계획)](#dr-재해-복구-계획)
-> - [[[리소스 관리](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%A6%AC%EC%86%8C%EC%8A%A4-%EA%B4%80%EB%A6%AC)](여기에_위키_URL_삽입#리소스-관리)](#리소스-관리)
-> - [[[보안 규정 준수](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%B3%B4%EC%95%88-%EA%B7%9C%EC%A0%95-%EC%A4%80%EC%88%98)](여기에_위키_URL_삽입#보안-규정-준수)](#보안-규정-준수)
-> - [[[비용 최적화](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%B9%84%EC%9A%A9-%EC%B5%9C%EC%A0%81%ED%99%94)](여기에_위키_URL_삽입#비용-최적화)](#비용-최적화)
-> - [[[트러블 슈팅](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)](여기에_위키_URL_삽입#트러블-슈팅)](#트러블-슈팅)
-<br />
-
 ## 인프라 개요
 
 ### 클라우드 제공자 및 지역
