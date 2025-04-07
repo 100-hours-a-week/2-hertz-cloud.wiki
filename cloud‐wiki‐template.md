@@ -1,24 +1,18 @@
 <html><head></head><body><h1>프로젝트 이름 - 클라우드 인프라 및 IaC 위키</h1>
-<h3><a href="https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C_URL_%EC%82%BD%EC%9E%85">운영 환경 대시보드</a></h3>
-<p><a href="https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_IaC_%EB%A0%88%ED%8F%AC_URL_%EC%82%BD%EC%9E%85">인프라 레포지토리</a>
-&lt;br /&gt;</p>
-<h2>목차</h2>
-<blockquote>
-<ul>
-<li><a href="">인프라 개요</a></li>
-<li><a href="">아키텍처 다이어그램</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#iac-%EA%B5%AC%EC%84%B1">IaC 구성</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95">환경 설정</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">배포 파이프라인</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EC%95%8C%EB%A6%BC">모니터링 및 알림</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#dr-%EC%9E%AC%ED%95%B4-%EB%B3%B5%EA%B5%AC-%EA%B3%84%ED%9A%8D">DR(재해 복구) 계획</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%A6%AC%EC%86%8C%EC%8A%A4-%EA%B4%80%EB%A6%AC">리소스 관리</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%B3%B4%EC%95%88-%EA%B7%9C%EC%A0%95-%EC%A4%80%EC%88%98">보안 규정 준수</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%B9%84%EC%9A%A9-%EC%B5%9C%EC%A0%81%ED%99%94">비용 최적화</a></li>
-<li><a href="https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">트러블 슈팅</a>
-&lt;br /&gt;</li>
-</ul>
-</blockquote>
+
+## 목차
+> - 인프라 개요  
+> - 아키텍처 다이어그램  
+> - IaC 구성  
+> - 환경 설정  
+> - 배포 파이프라인  
+> - 모니터링 및 알림  
+> - DR(재해 복구) 계획  
+> - 리소스 관리  
+> - 보안 규정 준수  
+> - 비용 최적화  
+> - 트러블 슈팅  
+
 <h2>인프라 개요</h2>
 <h3>클라우드 제공자 및 지역</h3>
 
@@ -35,17 +29,17 @@ GCP | asia-northeast3 | - | 백업 저장소
 <br />
 
 ## 목차
-> - [[인프라 개요](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B0%9C%EC%9A%94)](#인프라-개요)
-> - [[아키텍처 다이어그램](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)](#아키텍처-다이어그램)
-> - [[IaC 구성](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#iac-%EA%B5%AC%EC%84%B1)](#iac-구성)
-> - [[환경 설정](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](#환경-설정)
-> - [[배포 파이프라인](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)](#배포-파이프라인)
-> - [[모니터링 및 알림](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EC%95%8C%EB%A6%BC)](#모니터링-및-알림)
-> - [[DR(재해 복구) 계획](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#dr-%EC%9E%AC%ED%95%B4-%EB%B3%B5%EA%B5%AC-%EA%B3%84%ED%9A%8D)](#dr-재해-복구-계획)
-> - [[리소스 관리](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%A6%AC%EC%86%8C%EC%8A%A4-%EA%B4%80%EB%A6%AC)](#리소스-관리)
-> - [[보안 규정 준수](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%B3%B4%EC%95%88-%EA%B7%9C%EC%A0%95-%EC%A4%80%EC%88%98)](#보안-규정-준수)
-> - [[비용 최적화](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%EB%B9%84%EC%9A%A9-%EC%B5%9C%EC%A0%81%ED%99%94)](#비용-최적화)
-> - [[트러블 슈팅](https://claude.ai/chat/89d2c77e-fd8b-422a-bcab-072468ac499c#%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)](#트러블-슈팅)
+> - [[[인프라 개요](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B0%9C%EC%9A%94)](여기에_위키_URL_삽입#인프라-개요)](#인프라-개요)
+> - [[[아키텍처 다이어그램](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)](여기에_위키_URL_삽입#아키텍처-다이어그램)](#아키텍처-다이어그램)
+> - [[[IaC 구성](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#iac-%EA%B5%AC%EC%84%B1)](여기에_위키_URL_삽입#iac-구성)](#iac-구성)
+> - [[[환경 설정](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](여기에_위키_URL_삽입#환경-설정)](#환경-설정)
+> - [[[배포 파이프라인](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%B0%B0%ED%8F%AC-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)](여기에_위키_URL_삽입#배포-파이프라인)](#배포-파이프라인)
+> - [[[모니터링 및 알림](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EC%95%8C%EB%A6%BC)](여기에_위키_URL_삽입#모니터링-및-알림)](#모니터링-및-알림)
+> - [[[DR(재해 복구) 계획](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#dr-%EC%9E%AC%ED%95%B4-%EB%B3%B5%EA%B5%AC-%EA%B3%84%ED%9A%8D)](여기에_위키_URL_삽입#dr-재해-복구-계획)](#dr-재해-복구-계획)
+> - [[[리소스 관리](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%A6%AC%EC%86%8C%EC%8A%A4-%EA%B4%80%EB%A6%AC)](여기에_위키_URL_삽입#리소스-관리)](#리소스-관리)
+> - [[[보안 규정 준수](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%B3%B4%EC%95%88-%EA%B7%9C%EC%A0%95-%EC%A4%80%EC%88%98)](여기에_위키_URL_삽입#보안-규정-준수)](#보안-규정-준수)
+> - [[[비용 최적화](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%EB%B9%84%EC%9A%A9-%EC%B5%9C%EC%A0%81%ED%99%94)](여기에_위키_URL_삽입#비용-최적화)](#비용-최적화)
+> - [[[트러블 슈팅](https://claude.ai/chat/%EC%97%AC%EA%B8%B0%EC%97%90_%EC%9C%84%ED%82%A4_URL_%EC%82%BD%EC%9E%85#%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)](여기에_위키_URL_삽입#트러블-슈팅)](#트러블-슈팅)
 <br />
 
 ## 인프라 개요
