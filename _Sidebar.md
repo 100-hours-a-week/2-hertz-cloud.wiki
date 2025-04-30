@@ -1,6 +1,6 @@
 # ☁️ Cloud Infrastructure Wiki [Hertz (㎐)]
 
-[Cloud Home](https://github.com/100-hours-a-week/2-hertz-cloud)
+[Home](https://github.com/100-hours-a-week/2-hertz-cloud/wiki)
 
 <br>
 
